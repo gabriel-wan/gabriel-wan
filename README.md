@@ -5,10 +5,10 @@ I like turning messy, real-world problems into **software people actually use**.
 <img src="./assets/terminal-command-currently.svg" alt="gabriel at NUS command: currently" height="23">
 
 <pre>
-→ <a href="https://github.com/gabriel-wan/semsync"><b>semsync</b></a>          Canvas deadlines, NUSMods classes and exams in your calendar
-→ <a href="https://github.com/gabriel-wan/knowbuddy"><b>KnowBuddy</b></a>        permission-aware RAG over Slack, Drive, Jira and Confluence
+→ <a href="https://github.com/gabriel-wan/semsync"><b>semsync</b></a>          Canvas deadlines, NUSMods classes and exams in your calendar <a href="https://semsync.live">live ↗</a>
+→ <a href="https://github.com/gabriel-wan/knowbuddy"><b>KnowBuddy</b></a>        permission-aware RAG over Slack, Drive, Jira and Confluence <a href="https://knowbuddy.xyz">live ↗</a>
 → <a href="https://github.com/gabriel-wan/mini-gabriel"><b>mini-gabriel</b></a>     fine-tuning an LLM to write like me
-→ <a href="https://github.com/gabriel-wan/nus-gym-tracker"><b>nus-gym-tracker</b></a>  Telegram bot logging NUS gym crowds every 5 minutes
+→ <a href="https://github.com/gabriel-wan/nus-gym-tracker"><b>nus-gym-tracker</b></a>  Telegram bot logging NUS gym crowds every 5 minutes <a href="https://t.me/NUSGymTrackerBot">live ↗</a>
 </pre>
 
 <img src="./assets/terminal-command-stack.svg" alt="gabriel at NUS command: stack" height="23">
