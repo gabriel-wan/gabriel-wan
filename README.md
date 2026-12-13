@@ -23,5 +23,5 @@ frontend     React · Next.js · Firebase
 <img src="./assets/terminal-command-links.svg" alt="gabriel at NUS command: open links" height="23">
 
 <pre>
-<a href="https://gabrielwan.me">portfolio</a> · <a href="https://linkedin.com/in/gabrielwanjp">linkedin</a>
+<a href="https://gabrielwan.me">portfolio</a> · <a href="https://gabrielwan.me/Gabriel_Wan_CV.pdf">resume</a> · <a href="https://linkedin.com/in/gabrielwanjp">linkedin</a>
 </pre>
