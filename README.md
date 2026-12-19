@@ -2,6 +2,16 @@
 
 I like turning messy, real-world problems into **software people actually use**.
 
+<img src="./assets/terminal-command-open-source.svg" alt="gabriel at NUS command: open-source" height="23">
+
+<pre>
+→ <a href="https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+author%3Agabriel-wan"><b>ClickHouse</b></a>  open-source columnar database · 3 PRs merged  <a href="https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+author%3Agabriel-wan">all PRs ↗</a>
+  ├─ <a href="https://github.com/ClickHouse/ClickHouse/pull/143312">#143312</a>  18–34% less peak memory for MergeTree INSERTs on local disks
+  ├─ <a href="https://github.com/ClickHouse/ClickHouse/pull/141431">#141431</a>  schema for empty results in the Native format
+  ├─ <a href="https://github.com/ClickHouse/ClickHouse/pull/140089">#140089</a>  accurate rows-read stats for Parquet under PREWHERE
+  └─ <a href="https://github.com/ClickHouse/ClickHouse/pull/138850">#138850</a>  schema inference hints for 6 binary formats
+</pre>
+
 <img src="./assets/terminal-command-currently.svg" alt="gabriel at NUS command: currently" height="23">
 
 <pre>
@@ -16,7 +26,7 @@ I like turning messy, real-world problems into **software people actually use**.
 <pre>
 languages    Python · Java · TS/JS · C · SQL
 ml / llm     PyTorch · Unsloth (LoRA) · RAG · pgvector
-backend      FastAPI · Flask · Node.js · PostgreSQL · Docker
+backend      FastAPI · Flask · Node.js · PostgreSQL · ClickHouse · Docker
 frontend     React · Next.js · Firebase
 </pre>
 
